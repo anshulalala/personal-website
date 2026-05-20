@@ -17,8 +17,7 @@ const LINKS: ShowcaseLink[] = [
   {
     source: "conversations on careers",
     title: "podcast",
-    href: "https://conversationsoncareers.com/category/episodes/",
-    comingSoon: true,
+    href: "https://conversationsoncareers.com/2026/05/ai-ready-with-anshula-singh/",
   },
   {
     source: "cal poly wibwire",
