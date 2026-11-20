@@ -34,10 +34,10 @@ export default function LinkButton({
       <span
         className="lowercase"
         style={{
-          fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
-          fontVariationSettings: '"wght" 500, "ELGR" 1, "ELSH" 4',
+          fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
+          fontWeight: 500,
           fontSize: "1rem",
-          letterSpacing: "0.12em",
+          letterSpacing: "0.04em",
           color: "var(--color-ink)",
         }}
       >

@@ -10,47 +10,50 @@ export default function QuestsSection() {
   return (
     <section className="relative w-full px-6 pt-2 pb-12 sm:pt-3 sm:pb-16">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-12">
-        {/* <h2
+        <h2
           className="text-center lowercase"
           style={{
-            fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
-            fontVariationSettings: '"wght" 600, "ELGR" 1, "ELSH" 4',
+            fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
             fontSize: "clamp(1.25rem, 2.6vw, 1.875rem)",
             letterSpacing: "0.06em",
             color: "var(--color-paper)",
             textShadow: "3px 3px 0 var(--color-celestial-dusk)",
           }}
         >
-          current quests
-        </h2> */}
+          how i live my life
+        </h2>
 
         <Window
-          title="Current quests"
+          title="Quests"
           titleBarColor="var(--color-hot-pink)"
           titleColor="var(--color-paper)"
           className="w-full max-w-3xl"
           bodyClassName="flex flex-col gap-5 p-5 sm:flex-row sm:gap-6 sm:p-6"
         >
-          <QuestCard title="main quest">
-            <QuestLine>Experimenting &amp; evolving</QuestLine>
+          <QuestCard title="main quests">
             <QuestLine>
               investor, scout, builder, founder supporter, amateur writer
             </QuestLine>
             <QuestLine>
-              UW MBA / Madrona / Pioneer Square Labs 
+              UW MBA / Madrona Venture Group / Pioneer Square Labs 
             </QuestLine>
           </QuestCard>
 
-          <QuestCard title="side quests">
+          <QuestCard title="recent side quests i did">
             <QuestLine>
-              Walking the Camino this summer! 
+              Backpacked over 500 miles/800 kilometers across France and Spain
             </QuestLine>
             <QuestLine>
-              comedian manager, party planner, dancer, long
-              walker, photographer, ryt-200, baker
+              Improv with Improvolutions
             </QuestLine>
             <QuestLine>
-              engineering @ salesforce &amp; servicenow
+              Building @dreamnotconsume
+            </QuestLine>
+            <QuestLine>
+              I completed RYT200 
+            </QuestLine>
+            <QuestLine>
+              Ex engineer @ salesforce &amp; servicenow
             </QuestLine>
           </QuestCard>
         </Window>
@@ -67,14 +70,14 @@ function QuestCard({
   children: ReactNode;
 }) {
   const cardStyle: CSSProperties = {
-    background: "var(--color-celestial)",
+    background: "var(--color-rose)",
     border: "2px solid var(--color-ink)",
     boxShadow: "4px 4px 0 var(--color-ink)",
   };
 
   const titleStyle: CSSProperties = {
-    fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
-    fontVariationSettings: '"wght" 700, "ELGR" 1, "ELSH" 4',
+    fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
+    fontWeight: 700,
     fontSize: "clamp(1.05rem, 1.6vw, 1.25rem)",
     letterSpacing: "0.08em",
     color: "var(--color-ink)",
@@ -98,7 +101,7 @@ function QuestLine({ children }: { children: ReactNode }) {
     <p
       className="lowercase"
       style={{
-        fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
+        fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
         fontVariationSettings: '"wght" 500, "ELGR" 1, "ELSH" 4',
         fontSize: "clamp(0.95rem, 1.3vw, 1.05rem)",
         lineHeight: 1.45,

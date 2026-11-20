@@ -11,7 +11,7 @@ export default function LinksSection() {
         <h2
           className="text-center lowercase"
           style={{
-            fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
+            fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
             fontVariationSettings: '"wght" 600, "ELGR" 1, "ELSH" 4',
             fontSize: "clamp(1.25rem, 2.6vw, 1.875rem)",
             letterSpacing: "0.06em",
@@ -42,7 +42,7 @@ export default function LinksSection() {
             icon={<PenIcon size={56} />}
           />
           <LinkButton
-            href="mailto:anshula.singh@gmail.com"
+            href="mailto:anshulayaps@gmail.com"
             title="email"
             icon={<MailIcon size={56} />}
             label ="Contact me"

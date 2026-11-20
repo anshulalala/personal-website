@@ -5,6 +5,8 @@
   --color-celestial: #7ebce6;
   --color-celestial-deep: #5a9fce;
   --color-celestial-dusk: #3d7eb3;
+  --color-night: #1b2152;
+  --color-night-soft: #2a3a7c;
   --color-rose: #e0a9e4;
   --color-rose-deep: #c387d4;
   --color-peach: #fcc894;
@@ -12,6 +14,7 @@
   --color-moon: #f4d35e;
   --color-moon-deep: #d9b73e;
   --color-hot-pink: #ff3d8a;
+  --color-coral-blush: #ffccd3;;
   --color-paper: #fdf8f3;
   --color-ink: #1a2b4a;
   --color-ink-soft: #3b4870;
@@ -42,6 +45,11 @@
 @keyframes twinkle {
   0%, 100% { opacity: 0.25; transform: scale(0.8); }
   50% { opacity: 1; transform: scale(1.1); }
+}
+
+@keyframes constellation-twinkle {
+  0%, 100% { opacity: 0.75; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.08); }
 }
 
 @keyframes drift {

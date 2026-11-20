@@ -1,17 +1,34 @@
 import CelestialBackdrop from "./CelestialBackdrop";
+import TiltCard from "./TiltCard";
+import Constellation, { CONSTELLATIONS } from "./Constellation";
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-[44vh] w-full items-center justify-center overflow-hidden px-6 py-12 sm:min-h-[65vh] sm:py-0">
+    <section className="relative flex min-h-[34vh] w-full items-center justify-center overflow-hidden px-6 py-12 sm:min-h-[48vh] sm:py-16">
       <CelestialBackdrop />
+      <Constellation
+        data={CONSTELLATIONS.pink}
+        className="pointer-events-none absolute left-[4%] top-1/2 hidden w-[clamp(260px,30vw,440px)] -translate-y-1/2 md:block"
+      />
+      <Constellation
+        data={CONSTELLATIONS.gold}
+        className="pointer-events-none absolute right-[5%] top-[36%] hidden w-[clamp(220px,25vw,380px)] md:block"
+      />
 
       <div className="relative z-10 flex flex-col items-center text-center">
+        <div
+          className="animate-[float_8s_ease-in-out_infinite]"
+          style={{ animationDelay: "-2.8s" }}
+        >
+          <TiltCard />
+        </div>
+
         <h1
-          className="font-display leading-[0.92] tracking-tight text-[var(--color-paper)]"
+          className="mt-12 font-display leading-[0.92] tracking-tight text-[var(--color-paper)]"
           style={{
-            fontSize: "clamp(2.8rem, 9.8vw, 8.4rem)",
+            fontSize: "clamp(1.96rem, 6.86vw, 5.88rem)",
             textShadow:
-              "6px 6px 0 var(--color-rose-deep), 12px 12px 0 var(--color-peach-deep)",
+              "4px 4px 0 var(--color-rose-deep), 8px 8px 0 var(--color-peach-deep)",
           }}
         >
           <span className="block animate-[float_8s_ease-in-out_infinite]">ANSHULA</span>
@@ -23,6 +40,7 @@ export default function Hero() {
           </span>
         </h1>
 
+        {/* Tagline hidden for now — uncomment to bring it back
         <p
           className="mt-12 max-w-xl text-[var(--color-paper)]"
           style={{
@@ -35,6 +53,7 @@ export default function Hero() {
         >
           &quot;there&apos;s something interesting here.&quot;
         </p>
+        */}
       </div>
     </section>
   );

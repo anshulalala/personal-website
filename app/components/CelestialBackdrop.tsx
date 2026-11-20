@@ -29,12 +29,12 @@ const SPARKLES = [
 export default function CelestialBackdrop() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-      {/* Vertical depth — slightly darker at top, lighter near horizon */}
+      {/* Vertical depth — deep night blue at top, easing to sky blue at the bottom */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(180deg, var(--color-celestial-dusk) 0%, var(--color-celestial-deep) 35%, var(--color-celestial) 75%, var(--color-celestial) 100%)",
+            "linear-gradient(180deg, var(--color-night) 0%, var(--color-night-soft) 25%, var(--color-celestial-dusk) 52%, var(--color-celestial-deep) 76%, var(--color-celestial) 100%)",
         }}
       />
 

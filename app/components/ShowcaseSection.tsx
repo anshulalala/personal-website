@@ -38,13 +38,13 @@ const LINKS: ShowcaseLink[] = [
  */
 export default function ShowcaseSection() {
   return (
-    <section className="relative w-full px-6 pt-2 pb-24 sm:pt-3 sm:pb-32">
+    <section className="relative w-full px-6 pt-2 pb-6 sm:pt-3 sm:pb-8">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-12">
         <h2
           className="text-center lowercase"
           style={{
-            fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
-            fontVariationSettings: '"wght" 600, "ELGR" 1, "ELSH" 4',
+            fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
+            //fontVariationSettings: '"wght" 900, "ELGR" 1, "ELSH" 4',
             fontSize: "clamp(1.25rem, 2.6vw, 1.875rem)",
             letterSpacing: "0.06em",
             color: "var(--color-paper)",
@@ -56,8 +56,8 @@ export default function ShowcaseSection() {
 
         <Window
           title="features.mp3"
-          titleBarColor="var(--color-paper)"
-          titleColor="var(--color-hot-pink)"
+          titleBarColor="var(--color-hot-pink)"
+          titleColor="var(--color-paper)"
           bodyBackground="var(--color-paper)"
           className="w-full max-w-3xl"
           bodyClassName="flex flex-col gap-4 p-4 sm:gap-5 sm:p-5"
@@ -78,7 +78,7 @@ function Screen() {
     <div
       className="px-4 py-4 sm:px-6 sm:py-5"
       style={{
-        background: "var(--color-rose)",
+        background: "var(--color-coral-blush)",
         border: "2px solid var(--color-ink)",
       }}
     >
@@ -108,19 +108,22 @@ function TrackRow({
 
   const numStyle: CSSProperties = {
     ...baseText,
-    fontVariationSettings: '"wght" 700, "ELGR" 1, "ELSH" 4',
+    fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
+    fontWeight: 700,
     minWidth: "1.9rem",
     flexShrink: 0,
   };
 
   const sourceStyle: CSSProperties = {
     ...baseText,
-    fontVariationSettings: '"wght" 700, "ELGR" 1, "ELSH" 4',
+    fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
+    fontWeight: 700,
   };
 
   const titleStyle: CSSProperties = {
     ...baseText,
-    fontVariationSettings: '"wght" 500, "ELGR" 1, "ELSH" 4',
+    fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
+    fontWeight: 400,
   };
 
   const tagStyle: CSSProperties = {
