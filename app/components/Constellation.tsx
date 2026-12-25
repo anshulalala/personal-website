@@ -167,8 +167,8 @@ export default function Constellation({
       aria-hidden="true"
     >
       <g fill={data.lineColor}>
-        {linePx.map(([x, y]) => (
-          <rect key={`${x}-${y}`} x={x} y={y} width={1} height={1} />
+        {linePx.map(([x, y], i) => (
+          <rect key={i} x={x} y={y} width={1} height={1} />
         ))}
       </g>
 

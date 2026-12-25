@@ -9,10 +9,8 @@ export default function LinksSection() {
     <section className="relative w-full px-6 pt-8 pb-12 sm:pt-12 sm:pb-16">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-12">
         <h2
-          className="text-center lowercase"
+          className="text-center font-bold lowercase"
           style={{
-            fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
-            fontVariationSettings: '"wght" 600, "ELGR" 1, "ELSH" 4',
             fontSize: "clamp(1.25rem, 2.6vw, 1.875rem)",
             letterSpacing: "0.06em",
             color: "var(--color-paper)",
@@ -22,7 +20,7 @@ export default function LinksSection() {
           ways to bother me
         </h2>
 
-        <div className="flex w-full flex-col items-center justify-center gap-8 sm:flex-row sm:items-stretch">
+        <div className="flex w-full flex-col items-center justify-center gap-8 sm:max-w-[500px] sm:flex-row sm:flex-wrap sm:items-stretch lg:max-w-none">
           <LinkButton
             href="https://www.linkedin.com/in/anshula-singh/"
             title="linkedin"

@@ -32,12 +32,9 @@ export default function LinkButton({
     >
       {icon}
       <span
-        className="lowercase"
+        className="text-center lowercase"
         style={{
-          fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
-          fontWeight: 500,
-          fontSize: "1rem",
-          letterSpacing: "0.04em",
+          fontSize: "0.9rem",
           color: "var(--color-ink)",
         }}
       >

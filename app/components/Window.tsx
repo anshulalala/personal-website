@@ -3,7 +3,7 @@ import type { CSSProperties, ReactNode } from "react";
 type WindowControls = "full" | "minimal" | "none";
 
 type WindowBaseProps = {
-  /** Text shown in the title bar (lowercase, Handjet). */
+  /** Text shown in the title bar (lowercase). */
   title: string;
   /** Title bar background. Defaults to var(--color-rose-deep). */
   titleBarColor?: string;
@@ -38,7 +38,7 @@ type WindowProps = InteractiveWindowProps | StaticWindowProps;
  * Reusable retro-OS dialog window.
  *
  *   ┌──────────────────────┐
- *   │ title bar    □ ✕    │  <- titleBarColor (Handjet)
+ *   │ title bar    □ ✕    │  <- titleBarColor 
  *   ├──────────────────────┤
  *   │                      │
  *   │      [children]      │  <- paper body (override via bodyBackground)
@@ -72,6 +72,8 @@ export default function Window(props: WindowProps) {
   const wrapperStyle: CSSProperties = {
     border: "2px solid var(--color-ink)",
     boxShadow: "6px 6px 0 var(--color-ink)",
+    // Fills the gap when a row stretches a short window to match a taller one.
+    background: bodyBackground,
   };
 
   const titleBarStyle: CSSProperties = {
@@ -80,10 +82,10 @@ export default function Window(props: WindowProps) {
   };
 
   const titleTextStyle: CSSProperties = {
-    fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
-    fontVariationSettings: '"wght" 600, "ELGR" 1, "ELSH" 4',
-    fontSize: "0.95rem",
-    letterSpacing: "0.08em",
+    fontSize: "0.9rem",
+    fontWeight: 700,
+    letterSpacing: "0.02em",
+    whiteSpace: "nowrap",
     color: titleColor,
   };
 

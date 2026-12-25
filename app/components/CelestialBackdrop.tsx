@@ -1,9 +1,8 @@
 import Sparkle from "./Sparkle";
-import Moon from "./Moon";
 
 /**
  * Sparkles scattered across the hero. Positions are deliberately hand-placed
- * to avoid overlapping the centered title and to feel "random but balanced".
+ * to feel "random but balanced".
  *
  * `color` references CSS custom properties from globals.css.
  * `anim` is one of the keyframes registered in @theme.
@@ -37,19 +36,6 @@ export default function CelestialBackdrop() {
             "linear-gradient(180deg, var(--color-night) 0%, var(--color-night-soft) 25%, var(--color-celestial-dusk) 52%, var(--color-celestial-deep) 76%, var(--color-celestial) 100%)",
         }}
       />
-
-      {/* Crescent moon */}
-      <div
-        className="absolute"
-        style={{
-          top: "9%",
-          right: "8%",
-          color: "var(--color-moon)",
-          animation: "var(--animate-drift)",
-        }}
-      >
-        <Moon size={150} />
-      </div>
 
       {/* Twinkling sparkles */}
       {SPARKLES.map((s, i) => (

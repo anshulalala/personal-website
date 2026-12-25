@@ -41,10 +41,8 @@ export default function ShowcaseSection() {
     <section className="relative w-full px-6 pt-2 pb-6 sm:pt-3 sm:pb-8">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-12">
         <h2
-          className="text-center lowercase"
+          className="text-center font-bold lowercase"
           style={{
-            fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
-            //fontVariationSettings: '"wght" 900, "ELGR" 1, "ELSH" 4',
             fontSize: "clamp(1.25rem, 2.6vw, 1.875rem)",
             letterSpacing: "0.06em",
             color: "var(--color-paper)",
@@ -99,7 +97,6 @@ function TrackRow({
   link: ShowcaseLink;
 }) {
   const baseText: CSSProperties = {
-    fontFamily: "var(--font-handjet), Helvetica, Arial, sans-serif",
     fontSize: "clamp(0.95rem, 1.35vw, 1.1rem)",
     letterSpacing: "0.05em",
     color: "var(--color-ink)",
@@ -108,7 +105,6 @@ function TrackRow({
 
   const numStyle: CSSProperties = {
     ...baseText,
-    fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
     fontWeight: 700,
     minWidth: "1.9rem",
     flexShrink: 0,
@@ -116,13 +112,11 @@ function TrackRow({
 
   const sourceStyle: CSSProperties = {
     ...baseText,
-    fontFamily: "var(--font-special-elite), Helvetica, Arial, sans-serif",
     fontWeight: 700,
   };
 
   const titleStyle: CSSProperties = {
     ...baseText,
-    fontFamily: "var(--font-open-sans), Helvetica, Arial, sans-serif",
     fontWeight: 400,
   };
 
