@@ -9,9 +9,9 @@ import Sparkle from "./Sparkle";
  * `delay` staggers the start so sparkles never twinkle in unison.
  */
 const SPARKLES = [
-  { top: "8%",  left: "10%", size: 18, color: "var(--color-paper)",  anim: "var(--animate-twinkle)",       delay: 0.0 },
+  { top: "14%", left: "4%",  size: 18, color: "var(--color-paper)",  anim: "var(--animate-twinkle)",       delay: 0.0 },
   { top: "14%", left: "32%", size: 11, color: "var(--color-moon)",   anim: "var(--animate-twinkle-slow)",  delay: 0.6 },
-  { top: "5%",  left: "55%", size: 14, color: "var(--color-paper)",  anim: "var(--animate-twinkle)",       delay: 1.4 },
+  { top: "13%", left: "66%", size: 14, color: "var(--color-paper)",  anim: "var(--animate-twinkle)",       delay: 1.4 },
   { top: "20%", left: "73%", size: 10, color: "var(--color-rose)",   anim: "var(--animate-twinkle-fast)",  delay: 0.3 },
   { top: "32%", left: "6%",  size: 12, color: "var(--color-paper)",  anim: "var(--animate-twinkle-slow)",  delay: 2.1 },
   { top: "44%", left: "20%", size: 22, color: "var(--color-peach)",  anim: "var(--animate-twinkle)",       delay: 1.0 },
